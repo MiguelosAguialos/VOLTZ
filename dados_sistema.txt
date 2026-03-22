@@ -1,0 +1,13 @@
+===== USUÁRIOS =====
+User{id= 1, nome= 'Victor', email= 'victor@email.com'}
+User{id= 2, nome= 'Maria', email= 'maria@mail.com'}
+
+===== CRIPTOATIVOS =====
+Criptoativo{nome = 'Bitcoin', evolução = 5.6%}
+Criptoativo{nome = 'Ethereum', evolução = 3.2%}
+
+===== EMPRESAS =====
+Empresa{cnpj= 00.000.000/0001-00, nome = 'CryptoPlus'}
+Empresa{cnpj= 11.111.111/0001-11, nome = 'ChainBlock'}
+
+(Arquivo gerado automaticamente pelo sistema)
